@@ -12,6 +12,10 @@ Assets for `/teaching/index.html` and the home-page summary card.
 ## Video (carousels)
 Full lectures (swipeable, one at a time):
 - `lecture-intro-to-llms.mp4` (+ `lecture-poster.jpg`) — 224MB → 67MB
+- `lecture-llms-part2.mp4` (+ `lecture-llms2-poster.jpg`) — 117MB → 59MB.
+  Source recording showed a browser bookmark bar; masked with an ffmpeg
+  `drawbox=x=0:y=101:w=1545:h=50:color=0x3a3b3e:t=fill` (keeps the webcam thumbnail)
+  before scaling.
 - `lecture-signlang-intro.mp4` (+ `lecture-signlang-poster.jpg`) — 365MB → 93MB
 
 Paper presentations (swipeable, two at a time):
