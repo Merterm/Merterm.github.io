@@ -608,51 +608,6 @@
       <div class="tape-wrap" id="tape-wrap"></div>
     </div>
 
-    <!-- =============== TEACHING PHILOSOPHY =============== -->
-    <section class="block">
-      <h2 class="section-title">Teaching <span class="accent">Philosophy</span></h2>
-      <p class="section-sub">What I try to do every time I step in front of a class.</p>
-
-      <!-- Edit wording freely to match your voice. -->
-      <p class="philosophy">
-        I teach computer science as a <em>craft you build intuition for</em>, not a pile of formulas
-        to memorize, and I build that intuition with metaphors from the kitchen and from ordinary
-        life. A recursive call is a recipe that quietly makes a smaller version of itself, and a
-        cache is just keeping the spices you reach for most within arm's length. Most of all, I
-        start with <em>questions</em>. Why are we doing this? Why does this model work? How did we
-        get here, and will it really replace everything that came before? Only then do I reach for a
-        concrete, slightly playful example, something a student can picture, poke at, and break,
-        because the abstraction finally lands once they have <em>felt</em> the problem it solves. I
-        try to match my effort to theirs, so thirty minutes of homework earns thirty minutes of
-        feedback, and I read the room and change course the moment an idea stops landing.
-      </p>
-      <p class="philosophy">
-        Structure is what makes the risk-taking possible. My materials stay consistent and
-        deliberately minimal, every lecture opens and closes with a short recap, and the deadlines
-        are plain, so students can spend their energy on understanding instead of logistics. Inside
-        that frame I run the room as a <em>dialogue</em> and a <em>democracy</em>: I watch for the
-        backchannel cues, the furrowed brows and the quiet nods, and I poll the class about pace and
-        comprehension so that no one is quietly left behind and every voice counts. I stay honest
-        about the dead ends and frustrations of real research, which is what lets students try
-        things that might fail. Inclusive design tends to make the work better too, and our Alexa
-        Prize TaskBot, which generated signed-language instructions, is the example I keep coming
-        back to.
-      </p>
-      <p class="philosophy">
-        Above all, I teach language before I teach the tools. People choose their words from what a
-        language offers and from what a listener already shares, and selection is an old idea, since
-        Aristotle's <em>Rhetoric</em> and <em>Poetics</em> are both accounts of it, while a model
-        only samples from the text that people wrote. A student who feels that difference reads an
-        output as one choice among many and asks what the model assumed, and I treat a prompt the
-        very same way, as an utterance to a listener who cannot ask what you meant, which is exactly
-        where my research on ambiguity lives, where most of the instructions I studied carried more
-        than one reading. So my students are welcome to use generative AI, and they are graded on
-        their audit of it: what they asked, what the model assumed, and what they verified. The best
-        moment in any course I teach is still the same, when a student stops asking &ldquo;is this
-        right?&rdquo; and starts asking &ldquo;what if I tried&hellip;?&rdquo;
-      </p>
-    </section>
-
     <!-- =============== GALLERY: IN THE CLASSROOM =============== -->
     <section class="block">
       <h2 class="section-title">In the <span class="accent">Classroom</span></h2>
@@ -723,6 +678,16 @@
               <strong>Introduction to Large Language Models</strong> &mdash; a full class lecture from
               <em>Introduction to NLP</em> (CS 4120 / 6120, Northeastern, Fall 2025), tracing how we
               got from n-grams to open-weight frontier models.
+            </figcaption>
+          </figure>
+          <figure class="lecture-feature">
+            <video controls preload="none" poster="../images/teaching/lecture-llms2-poster.jpg"
+              src="../images/teaching/lecture-llms-part2.mp4"></video>
+            <figcaption>
+              <strong>Large Language Models, Part 2: Prompting &amp; Post-Training</strong> &mdash; the
+              follow-up lecture from <em>Introduction to NLP</em> (CS 4120 / 6120, Northeastern, Fall
+              2025), covering prompting, in-context learning, and how models are aligned after
+              pre-training.
             </figcaption>
           </figure>
           <figure class="lecture-feature">
@@ -1045,6 +1010,51 @@ client = InferenceClient(api_key=HF_TOKEN)
         </div>
       </div>
 
+    </section>
+
+    <!-- =============== TEACHING PHILOSOPHY =============== -->
+    <section class="block">
+      <h2 class="section-title">Teaching <span class="accent">Philosophy</span></h2>
+      <p class="section-sub">What I try to do every time I step in front of a class.</p>
+
+      <!-- Edit wording freely to match your voice. -->
+      <p class="philosophy">
+        I teach computer science as a <em>craft you build intuition for</em>, not a pile of formulas
+        to memorize, and I build that intuition with metaphors from the kitchen and from ordinary
+        life. A recursive call is a recipe that quietly makes a smaller version of itself, and a
+        cache is just keeping the spices you reach for most within arm's length. Most of all, I
+        start with <em>questions</em>. Why are we doing this? Why does this model work? How did we
+        get here, and will it really replace everything that came before? Only then do I reach for a
+        concrete, slightly playful example, something a student can picture, poke at, and break,
+        because the abstraction finally lands once they have <em>felt</em> the problem it solves. I
+        try to match my effort to theirs, so thirty minutes of homework earns thirty minutes of
+        feedback, and I read the room and change course the moment an idea stops landing.
+      </p>
+      <p class="philosophy">
+        Structure is what makes the risk-taking possible. My materials stay consistent and
+        deliberately minimal, every lecture opens and closes with a short recap, and the deadlines
+        are plain, so students can spend their energy on understanding instead of logistics. Inside
+        that frame I run the room as a <em>dialogue</em> and a <em>democracy</em>: I watch for the
+        backchannel cues, the furrowed brows and the quiet nods, and I poll the class about pace and
+        comprehension so that no one is quietly left behind and every voice counts. I stay honest
+        about the dead ends and frustrations of real research, which is what lets students try
+        things that might fail. Inclusive design tends to make the work better too, and our Alexa
+        Prize TaskBot, which generated signed-language instructions, is the example I keep coming
+        back to.
+      </p>
+      <p class="philosophy">
+        Above all, I teach language before I teach the tools. People choose their words from what a
+        language offers and from what a listener already shares, and selection is an old idea, since
+        Aristotle's <em>Rhetoric</em> and <em>Poetics</em> are both accounts of it, while a model
+        only samples from the text that people wrote. A student who feels that difference reads an
+        output as one choice among many and asks what the model assumed, and I treat a prompt the
+        very same way, as an utterance to a listener who cannot ask what you meant, which is exactly
+        where my research on ambiguity lives, where most of the instructions I studied carried more
+        than one reading. So my students are welcome to use generative AI, and they are graded on
+        their audit of it: what they asked, what the model assumed, and what they verified. The best
+        moment in any course I teach is still the same, when a student stops asking &ldquo;is this
+        right?&rdquo; and starts asking &ldquo;what if I tried&hellip;?&rdquo;
+      </p>
     </section>
   </div>
 
